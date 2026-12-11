@@ -1,0 +1,16 @@
+{
+  "build": "kbdp-2f57e5",
+  "stack": [
+    "bash",
+    "go",
+    "typescript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 978,
+  "rev": "kgdd-ca03"
+}
+# c5uern
