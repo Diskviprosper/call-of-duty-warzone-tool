@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "strict": true,
+    "outDir": "build"
+  },
+  "include": [
+    "*.ts"
+  ],
+  "rev": "wnbv-d244"
+}
+# 2ed5tq
